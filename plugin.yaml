@@ -6,3 +6,6 @@ provides_locales:
   - id: nn
     endonym: Norsk nynorsk
     rtl: false
+  - id: nb
+    endonym: Norsk bokmål
+    rtl: false
