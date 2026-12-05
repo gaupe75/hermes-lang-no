@@ -3,10 +3,10 @@
 Norwegian UI translations for [Hermes Agent](https://github.com/NousResearch/hermes-agent):
 Nynorsk (`nn`) and Bokmål (`nb`).
 
-| Locale | Core (CLI, gateway, tips) | TUI | Desktop |
-|--------|---------------------------|-----|---------|
-| `nn`   | 3538 / 3538               | –   | –       |
-| `nb`   | 3538 / 3538               | –   | –       |
+| Locale | Core (CLI, gateway, tips) | TUI         | Desktop |
+|--------|---------------------------|-------------|---------|
+| `nn`   | 3538 / 3538               | 1451 / 1451 | –       |
+| `nb`   | 3538 / 3538               | –           | –       |
 
 Keys that are not translated fall back to English.
 
