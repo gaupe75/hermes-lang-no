@@ -1,6 +1,6 @@
 name: hermes-lang-no
-version: 0.2.0
-description: "Norwegian language packs for Hermes Agent: Nynorsk (nn) and Bokmål (nb). Covers the core catalog (CLI, gateway, approval prompts and tips) and the TUI (hermes --tui); preserves command syntax, arguments and accepted answer letters. Text-only catalogs, no Python plugin code or network access."
+version: 0.3.0
+description: "Norwegian language packs for Hermes Agent: Nynorsk (nn) and Bokmål (nb). Covers the core catalog (CLI, gateway, approval prompts and tips), the TUI (hermes --tui) and Hermes Desktop; preserves command syntax, arguments and accepted answer letters. Text-only catalogs, no Python plugin code or network access."
 requires_hermes: ">=0.23.6"
 provides_locales:
   - id: nn
