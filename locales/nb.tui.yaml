@@ -1400,6 +1400,8 @@
 "userMessages.turn.code.contentPolicyBlocked.title": "Modelleverandøren avviste forespørselen (innholdsregler)"
 "userMessages.turn.code.contextOverflow.hint": "Kjør /compress, og så /retry."
 "userMessages.turn.code.contextOverflow.title": "Samtalen er for lang for denne modellen"
+"userMessages.turn.code.dataPolicyDenied.hint": "Bytt til en modell som ikke bruker data til trening, med /model, eller start en ny prat med /new."
+"userMessages.turn.code.dataPolicyDenied.title": "Denne modellen kan bruke dataene dine til trening, og denne praten inneholder et resultat fra en tilkoblet app"
 "userMessages.turn.code.formatError.hint": "Prøv /retry; hvis det vedvarer, bytt med /model."
 "userMessages.turn.code.formatError.hintNoRetry": "Velg en annen modell med /model; hvis det vedvarer, bytt med /model."
 "userMessages.turn.code.formatError.title": "Modelleverandøren avviste formatet på forespørselen"
