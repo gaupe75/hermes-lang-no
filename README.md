@@ -5,10 +5,11 @@ Nynorsk (`nn`) and Bokmål (`nb`).
 
 | Locale | Core (CLI, gateway, tips) | TUI         | Desktop     |
 |--------|---------------------------|-------------|-------------|
-| `nn`   | 3704 / 3704               | 1482 / 1482 | 6656 / 6656 |
-| `nb`   | 3704 / 3704               | 1482 / 1482 | 6656 / 6656 |
+| `nn`   | 3704 / 3704               | 1482 / 1482 | 7949 / 7956 |
+| `nb`   | 3704 / 3704               | 1482 / 1482 | 7949 / 7956 |
 
-Keys that are not translated fall back to English.
+Keys that are not translated fall back to English. The seven remaining Desktop keys
+are lists, objects or empty strings that a YAML pack cannot hold.
 
 ## Install
 
